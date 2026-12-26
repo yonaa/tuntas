@@ -12,3 +12,4 @@ html #view,.compact #view{padding:18px 24px 40px;margin:0 auto;width:100%;max-wi
 .muat{display:grid;place-items:center;min-height:50vh;text-align:center}
 @media(max-width:1000px){.tiga,.dua{grid-template-columns:minmax(0,1fr)}#strip:not([hidden]){grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:8px 15px}#strip .alur{grid-column:1/-1;grid-row:2}html #top,.compact #top{padding:8px 15px;flex-wrap:nowrap}html #view{padding:14px 15px 40px}}
 @media(max-width:600px){.nm0{display:none}#strip .alur small{display:none}.alur a,.alur span.no{padding:7px 8px}.alur b{font-size:13px}#strip .alur .ic{display:none}}
+.bhs button{min-width:40px;padding:0 8px}@media(max-width:480px){#top .bhs button{min-width:36px;padding:0 6px}#top .nb{display:none}}
